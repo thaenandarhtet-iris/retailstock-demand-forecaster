@@ -1,1 +1,2 @@
 {"source": "open_prices", "started_at": "2026-12-08T02:53:16Z", "null_prices": 6, "pages": 21, "parse_failures": 0, "rows": 941, "duration_s": 32.4}
+{"source": "open_prices", "started_at": "2026-12-08T23:59:03Z", "null_prices": 9, "pages": 22, "parse_failures": 0, "rows": 1156, "duration_s": 33.4}
