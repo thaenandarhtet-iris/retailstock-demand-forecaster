@@ -1,0 +1,1 @@
+{"source": "open_prices", "started_at": "2026-12-15T10:41:52Z", "pages": 0, "rows": 0, "parse_failures": 1, "null_prices": 0, "duration_s": 31.7, "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='prices.openfoodfacts.org', port=443): Read timed out. (read timeout=30)\"))"}
